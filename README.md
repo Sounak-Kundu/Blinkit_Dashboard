@@ -232,13 +232,13 @@ blinkit-inventory-analytics-dashboard/
 ## 13. Screenshots
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard]()
 
 ### Pivot Analysis
-![Pivot Analysis](screenshots/pivot-analysis.png)
+![Pivot Analysis]()
 
 ### Chotu Assistant
-![Chotu Assistant](screenshots/chotu-assistant.png)
+![Chotu Assistant](https://github.com/Sounak-Kundu/Blinkit_Dashboard/blob/main/prt%20sc/chotu-assistant.png)
 
 ---
 
