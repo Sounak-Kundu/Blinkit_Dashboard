@@ -36,7 +36,7 @@ An interactive inventory dashboard built in Microsoft Excel using PivotTables, s
 | AF Code | AF05375520 |
 | Trainer | Sayan Sir |
 | Submission Date | 11.12.2026 |
-| GitHub Username | [sounakkundu](https://github.com/Sounak-Kundu) |
+| GitHub Username | [Sounak-Kundu](https://github.com/Sounak-Kundu) |
 
 ---
 
