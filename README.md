@@ -1,4 +1,3 @@
-[README (1).md](https://github.com/user-attachments/files/36236521/README.1.md)
 # Blinkit Inventory Analytics Dashboard
 
 An interactive inventory dashboard built in Microsoft Excel using PivotTables, slicers, charts, formulas and VBA. It provides visibility into stock levels, low-stock risks, sales versus purchase trends and reorder requirements across four warehouses. The workbook also includes **Chotu**, a VBA-based assistant that answers common inventory questions.
