@@ -232,7 +232,7 @@ blinkit-inventory-analytics-dashboard/
 ## 13. Screenshots
 
 ### Dashboard
-![Dashboard]()
+![Dashboard](https://github.com/Sounak-Kundu/Blinkit_Dashboard/blob/main/prt%20sc/dashboard.png)
 
 ### Pivot Analysis
 ![Pivot Analysis]()
