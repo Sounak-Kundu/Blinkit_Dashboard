@@ -241,4 +241,4 @@ blinkit-inventory-analytics-dashboard/
 
 ---
 
-**Author:** Sounak Kundu · [GitHub](https://github.com/Sounak-Kundu)
+**Author :** Sounak Kundu · [GitHub](https://github.com/Sounak-Kundu)
