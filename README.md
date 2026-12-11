@@ -32,11 +32,11 @@ An interactive inventory dashboard built in Microsoft Excel using PivotTables, s
 | Duration | 4 Days |
 | Software | Microsoft Excel (Desktop) |
 | Automation | VBA (macros and UserForm) |
-| Student Name | Sujoy Modak |
-| AF Code | AF05383084 |
+| Student Name | Sounak Kundu |
+| AF Code | AF05375520 |
 | Trainer | Sayan Sir |
 | Submission Date | 11.12.2026 |
-| GitHub Username | [sujoymodak231](https://github.com/sujoymodak231) |
+| GitHub Username | [sounakkundu](https://github.com/Sounak-Kundu) |
 
 ---
 
@@ -242,4 +242,4 @@ blinkit-inventory-analytics-dashboard/
 
 ---
 
-**Author:** Sujoy Modak · [GitHub](https://github.com/sujoymodak231)
+**Author:** Sounak Kundu · [GitHub](https://github.com/Sounak-Kundu)
