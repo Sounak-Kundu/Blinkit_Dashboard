@@ -235,7 +235,7 @@ blinkit-inventory-analytics-dashboard/
 ![Dashboard](https://github.com/Sounak-Kundu/Blinkit_Dashboard/blob/main/prt%20sc/dashboard.png)
 
 ### Pivot Analysis
-![Pivot Analysis]()
+![Pivot Analysis](https://github.com/Sounak-Kundu/Blinkit_Dashboard/blob/main/prt%20sc/pivot-analysis.png)
 
 ### Chotu Assistant
 ![Chotu Assistant](https://github.com/Sounak-Kundu/Blinkit_Dashboard/blob/main/prt%20sc/chotu-assistant.png)
